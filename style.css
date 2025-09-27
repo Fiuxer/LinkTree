@@ -1,0 +1,51 @@
+body {
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #35066e, #0d011c);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+div {
+    position: absolute;
+    top: 50dvh;
+    display: flex;
+    justify-self: center;
+    flex-direction: column;
+    align-items: flex-start;
+    translate: 0 -50%;
+}
+
+::-webkit-scrollbar {
+    display: none;
+}
+
+.img1 {
+    position: fixed;
+    z-index: -1;
+    opacity: 0.3;
+    top: 10px;
+    left: 50%;
+    translate: -50% 0;
+}
+
+a {
+    /* Box decoration */
+    width: 200px;
+    height: 50px;
+    margin: 10px;
+    border-radius: 8px;
+    justify-self: center;
+    background: linear-gradient(to right, #8452c1, #9657e4);
+
+    /* Text decoration */
+    display: inline-block;
+    align-content: center;
+    text-align: center;
+    text-decoration: none;
+    color: #e6ddf0;
+    
+    transition: all 0.2s;
+
+    &:hover {
+        transform: scale(110%, 110%);
+    }
+}
